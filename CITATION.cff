@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use muse-maxina, please cite it as below."
+type: software
+title: muse-maxina
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse Maxina — a Muse AI project from FedPromptly, built with MuseAiBot."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/muse-maxina"
+url: "https://museaibot.github.io/muse-maxina/"
+license: MIT
+keywords:
+  - fedpromptly
+  - muse-ai
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
